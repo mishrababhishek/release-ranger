@@ -1,0 +1,23 @@
+🎉 Release Notes  
+Version: v1.0.0 | Date: 2025-11-18  
+
+🌐 Web (Frontend)
+
+New Features:
+✨ Implement add/edit project dialog
+✨ Enhance release notes UI with project selection and layout improvements
+✨ Introduce a main layout with a sidebar menu and dynamic menu items
+✨ Add a menu service for managing menu items and their states
+✨ Define a new interface for menu items for structure standardization
+✨ Update Angular dependencies to version 20.3.12 and related packages
+
+🛠️ API (Backend)
+
+New Endpoints / Features:
+🔌 No updates in this release
+
+Bug Fixes / Enhancements:
+🐞 No updates in this release
+
+💡 Note:
+Please use this thread for all conversations, questions, and findings related to this version.
